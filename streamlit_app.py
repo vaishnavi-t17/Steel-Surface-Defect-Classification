@@ -318,7 +318,5 @@ st.write(
     "accuracy."
 )
 
-st.caption(
-     Intended for learning and experimentation, "
-    "not industrial quality certification."
-)
+
+st.caption("Intended for learning and experimentation, not industrial quality certification.")
